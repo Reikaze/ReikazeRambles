@@ -150,7 +150,8 @@
 			display: flex;
 		}
 
-		.themeToggleLarge + .themeToggleSmall {
+		// Astro can insert a component script between the two buttons.
+		.themeToggleLarge ~ .themeToggleSmall {
 			display: none;
 		}
 	}
