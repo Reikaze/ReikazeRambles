@@ -2,9 +2,8 @@ import { buildMode, siteUrl } from "constants/site-config";
 import { toSiteUrl } from "utils/base-path";
 
 export const GET = () => {
-	// if (buildMode === "production") {
 	const body =
-		buildMode === "asdfasdf"
+		buildMode === "production"
 			? `
 # *
 User-agent: *
