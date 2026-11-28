@@ -62,7 +62,13 @@
 }
 
 .image {
-	background: var(--surface_primary_emphasis-low);
+	// Composite the translucent tint over an opaque base before overlapping the card.
+	background:
+		linear-gradient(
+			var(--surface_primary_emphasis-low),
+			var(--surface_primary_emphasis-low)
+		),
+		var(--background_primary);
 	color: var(--primary_default);
 	padding: var(--site-spacing);
 	position: absolute;
