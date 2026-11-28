@@ -7,13 +7,13 @@
 }
 ---
 
-![img](https://i.imgur.com/N2fyiMp.png)
+![img](./N2fyiMp.png)
 
 This year has been anything but tradition, with coronavirus in play, but there's some things that really would be better off staying the same, like the annual tradition of looking back on the best last year had to offer at the turn of the calendar. Here’s my two cents on what I think are the best that 2020 Anime has to offer, my Top 10 Anime of 2020.
 
 # Rules
 
-![](https://i.imgur.com/DaQSLVF.jpg)
+![](./DaQSLVF.jpg)
 
 My rules of this list are simple: if it aired/released this year, it can go on this list. I don’t see the point in only giving a show one chance during it’s airing season, and this is my list so I’ll list my favorite shows regardless of what season it started on. If this means that one show hogs the top spot for 2 years, than good for that show! If it’s an OVA or movie that came out during the duration of the season I fell in love with, then it may be there. I think that the seasonal split is arbitrary and unnecessary, so it’s completely gone here. Sorry about that, but that’s how I’m doing it.
 
@@ -21,7 +21,7 @@ Just an FYI, the placement of the show in the list is mostly based on my experie
 
 # Thoughts on Anime in 2020:
 
-![img](https://i.imgur.com/OhD6gQR.jpg)
+![img](./OhD6gQR.jpg)
 
 I'm going to be completely honest here: these past two years, I haven't watched a lot of anime. Hell, it was so bad that I didn't make a 2019 list, _til now anyways_. A part of this was me getting busy - I got into the junior year of an engineering degree at university and thus all my free time was gone. But if I'm being honest, that's an excuse: even when I was busy in the past, I still managed to find time for anime. Really, the culprit was that I stopped watching seasonally - before I would have a routine of watching about 10 shows a season, and finding an hour a day to catch up on the new shows. In 2019, I couldn't find 10 shows per season, and honestly the shows that were out really didn't appeal to me, and I didn't keep up since. I've turned to reading manga to get my fix, and that's replaced anime in my routine, but for anime, that's made watching seasonal shows all that harder, because I already know what's gonna happen for many shows that are airing.
 
@@ -31,7 +31,7 @@ To add to all of that, 2020 was quite possibly the slimmest year for anime as a 
 
 # 10. _Dorohedoro_
 
-![img](https://i.imgur.com/lwdDPVM.jpg)
+![img](./lwdDPVM.jpg)
 
 **Anime Made By:** MAPPA
 
@@ -45,7 +45,7 @@ _Dorohedoro_ is full of charm, is well produced with an absolutely unique presen
 
 # 9. _Sleepy Princess in the Demon Castle_
 
-![img](https://i.imgur.com/uR4deY6.jpg)
+![img](./uR4deY6.jpg)
 
 **Anime Made By:** Doga Kobo
 
@@ -59,7 +59,7 @@ Honestly in my opinion, _Sleepy Princess_ isn't really an exception to this, but
 
 # 8. _My Next Life as a Villainess: All Routes Lead to Doom_
 
-![img](https://i.imgur.com/nXVURy7.png)
+![img](./nXVURy7.png)
 
 **Anime Made By:** SILVER LINK.
 
@@ -73,7 +73,7 @@ Also, there's just really something about the sunshine girl brimming with positi
 
 # 7. _TONIKAWA: Over The Moon For You_
 
-![img](https://i.imgur.com/8VNlwa9.jpg)
+![img](./8VNlwa9.jpg)
 
 **Anime Made By:** Seven Arcs
 
@@ -89,7 +89,7 @@ While all of the above is true, honestly for me Tonikaku Kawaii's primary appeal
 
 # 6. _Ascendance of a Bookworm Season 2_
 
-![img](https://i.imgur.com/2bWA1CK.jpg)
+![img](./2bWA1CK.jpg)
 
 **Anime Made By:** Ajiado
 
@@ -103,7 +103,7 @@ As Myne transitions into the next phase of her life in this new world, she soon 
 
 # 5. _Chihayafuru Season 3_
 
-![https://i.imgur.com/o8rRzFF.png](https://i.imgur.com/o8rRzFF.png)
+![https://i.imgur.com/o8rRzFF.png](./o8rRzFF.png)
 
 **Anime Made By:** MADHOUSE
 
@@ -117,7 +117,7 @@ It's been a long time since we last saw _Chihayafuru_ - Season 2 aired back in 2
 
 # 4. _Haikyuu!!: To the Top_
 
-![img](https://i.imgur.com/SyP68iQ.png)
+![img](./SyP68iQ.png)
 
 **Anime Made By:** Production I.G
 
@@ -129,7 +129,7 @@ It's been a long time since we last saw _Chihayafuru_ - Season 2 aired back in 2
 
 # 3. _Kaguya-sama: Love is War Season 2_
 
-![img](https://i.imgur.com/LLCQddU.png)
+![img](./LLCQddU.png)
 
 **Anime Made By:** A-1 Pictures
 
@@ -145,7 +145,7 @@ So, with all of that said - what about the anime, and why is _Kaguya_ 3rd on thi
 
 # 2. _My Teen Romantic Comedy SNAFU Climax!_
 
-![img](https://i.imgur.com/Hx7YMkh.png)
+![img](./Hx7YMkh.png)
 
 **Anime Made By:** feel.
 
@@ -163,7 +163,7 @@ The show definitely has it's haters and detractors, especially with it's incredi
 
 # 1. _Keep Your Hands Off Eizouken!_
 
-![img](https://i.imgur.com/bwcqxt4.png)
+![img](./bwcqxt4.png)
 
 **Anime Made By:** Science SARU
 
