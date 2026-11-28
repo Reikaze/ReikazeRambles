@@ -1,0 +1,1 @@
+import{t as e}from"./pagination.BpKLNojy.js";export{e as Pagination};
