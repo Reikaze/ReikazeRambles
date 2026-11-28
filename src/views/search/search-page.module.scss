@@ -81,7 +81,8 @@
 	vertical-align: middle;
 }
 
-.fullPageContainer :is(button, select, input, a, [tabindex]):focus-visible {
+// Input components already draw their own focus ring around the field.
+.fullPageContainer :is(button, select, a, [tabindex]):not(input):focus-visible {
 	outline: var(--border-width_focus) solid var(--focus-outline_primary);
 	outline-offset: var(--spc-1x);
 }
