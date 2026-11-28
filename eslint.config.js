@@ -12,7 +12,6 @@ export default tseslint.config(
 	{
 		ignores: [
 			".astro/**",
-			"build-scripts/social-previews/dist/**",
 			"dist/**",
 			"node_modules/**",
 			"package-lock.json",
@@ -20,7 +19,6 @@ export default tseslint.config(
 			"**/*.min.js",
 			"content/**",
 			"public/content/**",
-			"public/generated/**",
 		],
 	},
 	eslint.configs.recommended,

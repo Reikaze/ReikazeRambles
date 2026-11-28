@@ -19,7 +19,7 @@ pnpm install
 pnpm dev
 ```
 
-Open the local URL printed by Astro. Keep the development server running while you write to preview your changes. Dependency installation also downloads Chromium for generating social preview images.
+Open the local URL printed by Astro. Keep the development server running while you write to preview your changes.
 
 ### Create the post
 
@@ -117,7 +117,9 @@ pnpm run build
 pnpm preview
 ```
 
-Open the preview URL printed by Astro and check the post and search again. Social preview image generation is skipped during a normal local build; the deployment workflow generates those images in CI. You don't need to commit `dist/`, `public/generated/`, or `public/content`.
+Open the preview URL printed by Astro and check the post and search again. Astro generates social preview images during every build, locally and in CI. You don't need to commit `dist/` or `public/content`.
+
+Each post's share image is also available in the development server at `/generated/<post-folder-name>.twitter-preview.jpg`. For example, open `/generated/blue-lock-vol-1-manga-review-manga.twitter-preview.jpg` to preview an existing post's card. The [Astro image route](./src/pages/generated/[postid].twitter-preview.jpg.ts) renders the [card component](./src/components/social-preview/social-preview.tsx) to SVG with Satori, then converts it to a 1280 × 640 JPEG with Sharp. Fonts, the logo, and the author photo are loaded locally, so image generation needs no browser or remote font requests.
 
 ### Publish an update
 

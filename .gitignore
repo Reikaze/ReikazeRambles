@@ -6,7 +6,6 @@ dist/
 /public/.ignored_*
 /public/unicorn-profile-pic-map.ts
 /public/searchIndex.js
-/public/generated/
 /public/*.epub
 
 # dependencies

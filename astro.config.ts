@@ -7,7 +7,6 @@ import { EnumChangefreq as ChangeFreq } from "sitemap";
 import { siteUrl } from "./src/constants/site-config";
 import { symlinkDir } from "symlink-dir";
 import * as path from "path";
-import { astroIntegrationCopyGenerated } from "./src/utils/markdown/astro-integration-copy-generated";
 
 await symlinkDir(path.resolve("content"), path.resolve("public/content"));
 
@@ -29,7 +28,6 @@ export default defineConfig({
 				};
 			},
 		}),
-		astroIntegrationCopyGenerated(),
 	],
 	vite: {
 		css: {

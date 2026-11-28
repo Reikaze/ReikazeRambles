@@ -9,7 +9,6 @@
 			],
 			"entry": [
 				"src/pages/**/*.{astro,js,jsx,ts,tsx}",
-				"build-scripts/social-previews/{index,live-server}.ts",
 				"build-scripts/epubs/generate-epubs.ts",
 				"public/{sw,uninstall-sw}.js",
 			],

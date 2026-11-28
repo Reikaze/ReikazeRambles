@@ -2,8 +2,7 @@
 	"extends": "./tsconfig.json",
 	"compilerOptions": {
 		"jsx": "react-jsx",
-		"jsxImportSource": "preact",
-		"outDir": "build-scripts/social-previews/dist"
+		"jsxImportSource": "preact"
 	},
-	"include": ["build-scripts/social-previews/layouts/*.tsx"]
+	"include": ["build-scripts/epubs/**/*.ts", "build-scripts/epubs/**/*.tsx"]
 }
