@@ -4,6 +4,8 @@ import BackButton from "./back-button/back-button.astro";
 import style from "./header.module.scss";
 import logo from "src/assets/reikaze-full-logo.png?url";
 import { isBasePath, withBasePath } from "utils/base-path";
+import { Button, IconOnlyButton } from "components/button/button";
+import { Icon } from "astro-icon/components";
 
 const path = Astro.url.pathname;
 const isHome = isBasePath(path);
@@ -30,6 +32,23 @@ const props = Astro.props as {
 		}
 
 		<div class={`d-flex ${style.icons}`}>
+			<Button
+				class={style.searchLinkText}
+				href={withBasePath("/search")}
+				aria-current={path.replace(/\/$/, "") === withBasePath("/search")
+					? "page"
+					: undefined}
+			>
+				<Icon slot="leftIcon" name="search" />
+				Search
+			</Button>
+			<IconOnlyButton
+				href={withBasePath("/search")}
+				class={style.searchSmall}
+				aria-label="Search"
+			>
+				<Icon name="search" />
+			</IconOnlyButton>
 			{
 				isHome ? (
 					<DarkLightButton variant="large" class={style.themeToggleLarge} />

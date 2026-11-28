@@ -6,9 +6,21 @@ import authorsSvg from "src/icons/authors.svg?raw";
 import { getHrefContainerProps } from "utils/href-container-script";
 import { withBasePath } from "utils/base-path";
 
+export type PostCardInfo = Pick<
+	PostInfo,
+	| "slug"
+	| "title"
+	| "authors"
+	| "tags"
+	| "description"
+	| "published"
+	| "publishedMeta"
+	| "wordCount"
+>;
+
 interface PostCardProps {
 	headingTag?: "h1" | "h2" | "h3" | "h4" | "h5" | "h6";
-	post: PostInfo;
+	post: PostCardInfo;
 	authors: Pick<UnicornInfo, "id" | "name">[];
 	class?: string;
 }

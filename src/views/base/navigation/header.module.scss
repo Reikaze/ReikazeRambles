@@ -50,9 +50,12 @@
 
 .logo {
 	text-decoration: none;
+	min-width: 0;
 
 	img {
 		width: auto;
+		max-width: 100%;
+		object-fit: contain;
 		height: var(--header_logo_size);
 		filter: var(--shadow_sticker_drop_shadow);
 	}
@@ -89,6 +92,7 @@
 
 .icons {
 	margin-left: auto;
+	flex-shrink: 0;
 	gap: var(--header_button-gap);
 
 	justify-content: flex-end;
@@ -117,7 +121,14 @@
 		display: none;
 	}
 
+	.searchLinkText {
+		display: none;
+	}
+
 	@include from($tabletLarge) {
+		.searchLinkText {
+			display: flex;
+		}
 		.searchSmall {
 			display: none;
 		}

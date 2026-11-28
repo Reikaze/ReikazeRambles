@@ -1,0 +1,25 @@
+---
+import Document from "../layouts/document.astro";
+import SEO from "components/seo/seo.astro";
+import SearchPage from "src/views/search/search-page";
+import { withBasePath } from "utils/base-path";
+---
+
+<Document size="xl">
+	<SEO
+		slot="head"
+		title="Search"
+		description="Find reviews, articles, and rambles by topic or tag."
+	/>
+	<main>
+		<h1 class="visually-hidden">Search</h1>
+		<SearchPage client:load />
+		<noscript>
+			<p>
+				Search needs JavaScript. You can also <a href={withBasePath("/page/1")}
+					>browse all articles</a
+				>.
+			</p>
+		</noscript>
+	</main>
+</Document>

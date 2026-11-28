@@ -1,0 +1,38 @@
+@use "src/tokens" as *;
+@use "filter-sidebar-props";
+
+:root {
+	--search-page_filter_list_controls_padding-start: var(--spc-4x);
+	--search-page_filter_list_controls_padding-end: var(--spc-1x);
+	--search-page_filter_list_controls_padding-vertical: var(--spc-2x);
+
+	@include from($desktopSmall) {
+		--search-page_filter_list_controls_padding-start: var(--spc-5x);
+		--search-page_filter_list_controls_padding-end: var(--spc-2x);
+	}
+}
+
+.container {
+	display: flex;
+	align-items: center;
+	gap: var(--spc-2x);
+	padding: var(--search-page_filter_list_controls_padding-vertical)
+		var(--search-page_filter_list_controls_padding-end)
+		var(--search-page_filter_list_controls_padding-vertical)
+		var(--search-page_filter_list_controls_padding-start);
+
+	border-radius: 100vmax;
+	border: var(--search-page_filter_list_divider_width) solid
+		var(--search-page_filter_list_divider_color);
+}
+
+.container select {
+	min-width: 0;
+	flex: 1;
+	min-height: var(--min-target-size_s);
+	color: var(--foreground_emphasis-high);
+	background: var(--background_primary);
+	border: 0;
+	border-radius: var(--corner-radius_s);
+	font: inherit;
+}

@@ -123,7 +123,9 @@
 		"*.{js,ts,astro,jsx}": "prettier --write"
 	},
 	"dependencies": {
+		"@tanstack/react-query": "^5.108.4",
 		"medium-zoom": "^1.1.0",
+		"minisearch": "^7.2.0",
 		"preact": "10.29.8",
 		"react-aria": "^3.51.0",
 		"react-stately": "^3.49.0",
